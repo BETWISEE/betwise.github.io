@@ -1,16 +1,6 @@
-# BETWISE Website
+# BETWISE v2
+Sube todos estos archivos directamente a la raíz del repositorio GitHub Pages.
 
-Sitio web responsive y PWA inicial de BETWISE.
+Incluye diseño responsive negro/esmeralda, navegación Scanner/Partidos/Comparador/Historial, entrada por texto, imagen (OCR experimental) y enlace, modos Automático y Personalizado, siete factores y resultados con análisis desplegable.
 
-## Archivos
-- `index.html`: estructura y contenido.
-- `styles.css`: diseño adaptable a móvil y escritorio.
-- `app.js`: scanner demo de cuotas decimales.
-- `manifest.webmanifest` y `sw.js`: instalación PWA y caché básica.
-- `icon.svg`: icono.
-
-## Publicar gratis con GitHub Pages
-Sube el contenido de esta carpeta a la raíz de un repositorio público. En GitHub abre Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save. Espera a que aparezca la URL.
-
-## Estado y límites
-Esta versión es una presentación web con un scanner matemático de demostración. No incluye probabilidades deportivas reales, pronósticos, scraping de casas de apuestas, backend, cuentas, pagos ni lectura OCR de capturas. La probabilidad mostrada es solamente la implícita en la cuota y no representa la probabilidad real de ganar. No publicar claves API en archivos del navegador.
+Limitaciones: no hay backend, cuentas, base de datos, APIs deportivas, cuotas en vivo, lesiones verificadas, noticias ni modelos predictivos. No se calculan probabilidades ni valor esperado reales. El OCR usa Tesseract.js vía CDN y requiere conexión. Los enlaces se registran, pero no se extraen automáticamente.
